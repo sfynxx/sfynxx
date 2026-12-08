@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs>
+    <linearGradient id="titanium" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F5F7"/>
+      <stop offset="100%" stop-color="#A1A1AA"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="400" rx="20" fill="#111111"/>
+
+  <g text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif">
+    <text x="450" y="200"
+          font-size="67.5"
+          font-weight="300"
+          letter-spacing="1"
+          fill="url(#titanium)">Beauty in the unseen.</text>
+
+    <text x="450" y="262"
+          font-size="20"
+          font-weight="300"
+          letter-spacing="7.5"
+          fill="#8E8E93">iOS DEVELOPMENT</text>
+  </g>
+</svg>
